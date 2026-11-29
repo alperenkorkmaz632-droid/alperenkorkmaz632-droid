@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alperen Korkmaz – Portfolyo</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--muted:#6a655d;--card:#fff;--line:#e6e1d8;--accent:#3b5bdb;--accent-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16151a;--fg:#f0ede7;--muted:#a09ba3;--card:#212026;--line:#33313a;--accent:#7c93ff;--accent-fg:#16151a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;justify-content:flex-end;padding:18px 0;font-size:.9rem}
+nav a{color:var(--muted);text-decoration:none}
+.hero{padding:48px 0 40px}
+.avatar{width:84px;height:84px;border-radius:50%;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:2rem;font-weight:700;margin-bottom:20px}
+h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15;margin:0 0 12px}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);padding:11px 22px;border-radius:10px;text-decoration:none;font-weight:600;word-break:break-all}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:1.3rem;margin:0 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.9rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="#hakkimda">Hakkımda</a><a href="#yetenekler">Yetenekler</a><a href="#projeler">Projeler</a><a href="#iletisim">İletişim</a></nav>
+
+  <header class="hero">
+    <div class="avatar">AK</div>
+    <h1>Merhaba, ben Alperen Korkmaz.</h1>
+    <p class="lead">10. sınıf öğrencisiyim. TÜBİTAK projeleri yapıyor, projelerde takım lideri olarak çalışıyorum.</p>
+    <a class="btn" href="#projeler">Projelerimi gör</a>
+  </header>
+
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+    <p>Türkiye’de 10. sınıf öğrencisiyim. TÜBİTAK projelerine katılıyorum ve geçen yıl takımımızla önemli başarılar elde ettik. Yeni projeler geliştirmeyi ve ekip çalışmasını seviyorum.</p>
+  </section>
+
+  <section id="yetenekler">
+    <h2>Yetenekler</h2>
+    <div class="tags"><span class="tag">Proje geliştirme</span><span class="tag">Takım liderliği</span><span class="tag">TÜBİTAK projeleri</span><span class="tag">Ekip çalışması</span></div>
+  </section>
+
+  <section id="projeler">
+    <h2>Projeler</h2>
+    <div class="grid">
+      <div class="card"><h3>🏆 TÜBİTAK Projesi</h3><p>Geçen yıl takım lideri olarak katıldığımız projede önemli başarılar elde ettik.</p></div>
+      <div class="card"><h3>🚀 Yeni Projeler</h3><p>Yeni fikirler üzerinde çalışıyorum. Yakında burada olacak.</p></div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <p>Benimle iletişime geçmek istersen e-posta gönderebilirsin.</p>
+    <a class="btn" href="mailto:alperen.korkmaz632@gmail.com">alperen.korkmaz632@gmail.com</a>
+  </section>
+
+  <footer>© 2026 Alperen Korkmaz</footer>
+</div>
+</body>
+</html>
